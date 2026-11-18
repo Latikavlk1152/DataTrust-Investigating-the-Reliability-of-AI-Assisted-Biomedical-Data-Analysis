@@ -1,0 +1,30 @@
+# Core Data Engineering & Relational Storage
+sqlalchemy>=2.0.30
+psycopg2-binary>=2.9.9
+pandas>=2.2.0
+numpy>=1.26.4
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+
+# Machine Learning, Statistical Anomaly Detection & Graph Algorithms
+scikit-learn>=1.4.2
+scipy>=1.13.0
+networkx>=3.3
+
+# Local LLM & Semantic Embeddings
+ollama>=0.2.0
+
+# SQL Parsing & Deterministic Guardrails
+sqlglot>=23.12.0
+
+# Interactive UI, Visualization & Experimentation
+streamlit>=1.35.0
+plotly>=5.22.0
+jupyter>=1.0.0
+matplotlib>=3.8.4
+seaborn>=0.13.2
+
+# Testing & Code Quality
+pytest>=8.2.0
+ruff>=0.4.4
