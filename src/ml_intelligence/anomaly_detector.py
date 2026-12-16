@@ -227,3 +227,40 @@ def evaluate_predictions(
         chembl_flagged_captured=chembl_flagged_captured,
         unflagged_non_injected_flagged=unflagged_non_injected_flagged,
     )
+
+
+def inject_controlled_anomalies(
+    df: pd.DataFrame,
+    amount_col: str = "amount",
+    value_col: str | None = None,
+    unit_col: str = "standard_units",
+    anomaly_fraction: float | None = None,
+    error_fraction: float = 0.05,
+    scale_factor: float = 1000.0,
+    random_seed: int = 42,
+    injection_run_id: str | None = None,
+) -> tuple[pd.DataFrame, np.ndarray]:
+    """Compatibility wrapper returning (perturbed_df, y_true) for UI and foundation tests."""
+    target_col = value_col or amount_col
+    target_fraction = anomaly_fraction if anomaly_fraction is not None else error_fraction
+
+    work_df = df.copy().reset_index(drop=True)
+    added_temp_id = False
+    if "activity_id" not in work_df.columns:
+        work_df["activity_id"] = np.arange(1, len(work_df) + 1, dtype=int)
+        added_temp_id = True
+
+    perturbed_df, y_true, _ = inject_controlled_recording_errors(
+        df=work_df,
+        value_col=target_col,
+        unit_col=unit_col,
+        error_fraction=target_fraction,
+        scale_factor=scale_factor,
+        random_seed=random_seed,
+        injection_run_id=injection_run_id,
+    )
+
+    if added_temp_id and "activity_id" in perturbed_df.columns:
+        perturbed_df = perturbed_df.drop(columns=["activity_id"])
+
+    return perturbed_df, y_true

@@ -1,4 +1,4 @@
-"""DataTrust 2.0 — Warehouse Telemetry, Schema Graph & Governed Query Workbench."""
+"""DataTrust  — Biomedical Reliability Telemetry, Schema Graph & Governed Query Workbench."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ from src.ml_intelligence.anomaly_detector import (
 from src.query_engine.nl_to_sql import execute_readonly_query, generate_sql_from_question
 
 st.set_page_config(
-    page_title="DataTrust 2.0 | Storage & Governance",
+    page_title="DataTrust | Storage & Governance",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -98,7 +98,7 @@ except Exception:
     pg_connected = False
 
 with st.sidebar:
-    st.markdown("### 🛡️ DataTrust 2.0")
+    st.markdown("### 🛡️ DataTrust ")
     st.caption("Storage · Catalog Graph · Quality · SQL")
     st.divider()
 
@@ -115,7 +115,7 @@ with st.sidebar:
 
     st.divider()
     st.markdown("**Runtime Status**")
-    st.write(f"• Warehouse: `core_dw` (500k tx)")
+    st.write("• Schema: `bio_research`")
     st.write(f"• Graph Nodes: `{len(graph.nodes)}` ({'live' if pg_connected else 'offline'})")
     st.write(f"• Model: `{settings.ollama_model}`")
     st.write("• Guardrail: `sqlglot SELECT`")
@@ -124,7 +124,7 @@ st.markdown(
     f"""
     <div class="dt-banner">
         <span class="dt-ochre-tag">Systems Lab</span>
-        <div class="dt-banner-title">🛡️ DataTrust 2.0 — {module}</div>
+        <div class="dt-banner-title">🛡️ DataTrust — {module}</div>
         <div class="dt-banner-sub">Empirical database internals, structural metadata discovery, outlier profiling &amp; AST-checked analytics</div>
     </div>
     """,
@@ -241,34 +241,36 @@ elif module == "Outlier Evaluation":
             rng = np.random.default_rng(settings.random_seed)
             df_sim = pd.DataFrame(
                 {
-                    "customer_id": rng.integers(1, 5001, size=sample_rows),
-                    "product_id": rng.integers(1, 201, size=sample_rows),
-                    "amount": np.round(rng.exponential(scale=350.0, size=sample_rows) + 20.0, 2),
+                    "activity_id": np.arange(1, sample_rows + 1, dtype=int),
+                    "standard_units": np.full(sample_rows, "nM"),
+                    "standard_value": np.round(rng.exponential(scale=350.0, size=sample_rows) + 20.0, 2),
                 }
             )
             perturbed, y_true = inject_controlled_anomalies(
-                df_sim, amount_col="amount", anomaly_fraction=spike_rate, random_seed=settings.random_seed
+                df_sim, value_col="standard_value", anomaly_fraction=spike_rate, random_seed=settings.random_seed
             )
-            amt = perturbed["amount"].to_numpy(dtype=float)
+            val = perturbed["standard_value"].to_numpy(dtype=float)
 
             metrics = [
-                evaluate_predictions("Z-Score (|z| > 3.0)", y_true, detect_zscore_anomalies(amt, 3.0)).__dict__,
-                evaluate_predictions("IQR Fence (1.5x)", y_true, detect_iqr_anomalies(amt, 1.5)).__dict__,
+                evaluate_predictions("Z-Score (|z| > 3.0)", y_true, detect_zscore_anomalies(val, 3.0)).__dict__,
+                evaluate_predictions("IQR Fence (1.5x)", y_true, detect_iqr_anomalies(val, 1.5)).__dict__,
                 evaluate_predictions(
                     "Isolation Forest",
                     y_true,
-                    detect_isolation_forest_anomalies(perturbed, contamination=spike_rate, random_seed=settings.random_seed),
+                    detect_isolation_forest_anomalies(
+                        perturbed[["standard_value"]], contamination=spike_rate, random_seed=settings.random_seed
+                    ),
                 ).__dict__,
             ]
             st.dataframe(pd.DataFrame(metrics), use_container_width=True, hide_index=True)
 
 elif module == "Governed SQL Runner":
     q_input = st.text_input(
-        "Analytical question over core_dw",
-        value="Show total transaction amount by region and product category",
+        "Analytical question over bio_research",
+        value="Show average standard_value by standard_type and standard_units from bio_research.fact_bioactivities",
     )
     if st.button("Generate & Validate Read-Only SQL", type="primary"):
-        plan = generate_sql_from_question(q_input, graph)
+        plan = generate_sql_from_question(q_input, graph, context_mode="scientific")
         st.caption(f"Engine: `{plan['source_mode']}` · AST Guardrail: `{plan['validation_message']}`")
         st.code(plan["sql"], language="sql")
 
