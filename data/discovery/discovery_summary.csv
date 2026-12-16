@@ -1,0 +1,40 @@
+fetched_at_utc,section,key,count
+2026-11-19T22:39:43.021620+00:00,chembl_standard_type,IC50,69
+2026-11-19T22:39:43.021620+00:00,chembl_standard_type,Ki,31
+2026-11-19T22:39:43.021620+00:00,chembl_raw_units,uM,100
+2026-11-19T22:39:43.021620+00:00,chembl_standard_units,nM,100
+2026-11-19T22:39:43.021620+00:00,chembl_validity_comment,<NONE/NULL>,58
+2026-11-19T22:39:43.021620+00:00,chembl_validity_comment,Outside typical range,42
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,External Id,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,INSDC center name,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,INSDC first public,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,INSDC last update,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,INSDC status,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,NCBI submission model,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,NCBI submission package,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,organism,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,project name,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,sample name,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,title,50
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,strain,49
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,description,47
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,env_local_scale,40
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,geo loc name,38
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,env_broad_scale,37
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,env_medium,36
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,locus_tag_prefix,32
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,isol_growth_condt,28
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,type material,26
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,collection date,24
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,source_material_id,22
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,biotic relationship,20
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,lat lon,17
+2026-11-19T22:39:43.021620+00:00,biosamples_characteristic_key,trophic_level,17
+2026-11-19T22:39:43.021620+00:00,biosamples_link_rel,self,50
+2026-11-19T22:39:43.021620+00:00,biosamples_link_rel,applyCurations,50
+2026-11-19T22:39:43.021620+00:00,biosamples_link_rel,curationLinks,50
+2026-11-19T22:39:43.021620+00:00,biosamples_link_rel,curationLink,50
+2026-11-19T22:39:43.021620+00:00,biosamples_link_rel,structuredData,50
+2026-11-19T22:39:43.021620+00:00,biosamples_qc,empty_characteristics,0
+2026-11-19T22:39:43.021620+00:00,biosamples_qc,with_external_references,6
+2026-11-19T22:39:43.021620+00:00,biosamples_qc,repeated_accessions,0

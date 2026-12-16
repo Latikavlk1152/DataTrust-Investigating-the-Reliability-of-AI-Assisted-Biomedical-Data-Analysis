@@ -1,0 +1,45 @@
+fetched_at_utc,category,key,value
+2026-11-20T12:09:35.687608+00:00,standard_type,IC50,213
+2026-11-20T12:09:35.687608+00:00,standard_type,Ki,31
+2026-11-20T12:09:35.687608+00:00,standard_type,Ratio IC50,30
+2026-11-20T12:09:35.687608+00:00,standard_type,Inhibition,55
+2026-11-20T12:09:35.687608+00:00,standard_type,GI50,1
+2026-11-20T12:09:35.687608+00:00,standard_type,k_off,34
+2026-11-20T12:09:35.687608+00:00,standard_type,kon,33
+2026-11-20T12:09:35.687608+00:00,standard_type,Activity,1
+2026-11-20T12:09:35.687608+00:00,standard_type,FC,1
+2026-11-20T12:09:35.687608+00:00,standard_type,Effect,1
+2026-11-20T12:09:35.687608+00:00,raw_units,uM,147
+2026-11-20T12:09:35.687608+00:00,raw_units,<NULL>,53
+2026-11-20T12:09:35.687608+00:00,raw_units,%,55
+2026-11-20T12:09:35.687608+00:00,raw_units,nM,77
+2026-11-20T12:09:35.687608+00:00,raw_units,s-1,34
+2026-11-20T12:09:35.687608+00:00,raw_units,M-1-s-1,33
+2026-11-20T12:09:35.687608+00:00,raw_units,ng/ml,1
+2026-11-20T12:09:35.687608+00:00,standard_units,nM,244
+2026-11-20T12:09:35.687608+00:00,standard_units,<NULL>,65
+2026-11-20T12:09:35.687608+00:00,standard_units,%,56
+2026-11-20T12:09:35.687608+00:00,standard_units,s-1,34
+2026-11-20T12:09:35.687608+00:00,standard_units,ng/ml,1
+2026-11-20T12:09:35.687608+00:00,validity_comment,<NONE/NULL>,357
+2026-11-20T12:09:35.687608+00:00,validity_comment,Outside typical range,42
+2026-11-20T12:09:35.687608+00:00,validity_comment,Potential transcription error,1
+2026-11-20T12:09:35.687608+00:00,null_count,data_validity_comment,357
+2026-11-20T12:09:35.687608+00:00,null_count,data_validity_description,357
+2026-11-20T12:09:35.687608+00:00,null_count,standard_relation,15
+2026-11-20T12:09:35.687608+00:00,null_count,standard_value,82
+2026-11-20T12:09:35.687608+00:00,null_count,relation,15
+2026-11-20T12:09:35.687608+00:00,null_count,value,82
+2026-11-20T12:09:35.687608+00:00,null_count,standard_units,65
+2026-11-20T12:09:35.687608+00:00,null_count,units,53
+2026-11-20T12:09:35.687608+00:00,relationships,unique_documents,24
+2026-11-20T12:09:35.687608+00:00,relationships,unique_assays,58
+2026-11-20T12:09:35.687608+00:00,relationships,avg_assays_per_doc,2.4167
+2026-11-20T12:09:35.687608+00:00,relationships,avg_obs_per_assay,6.8966
+2026-11-20T12:09:35.687608+00:00,unit_check_um_to_nm,total_um_rows,147
+2026-11-20T12:09:35.687608+00:00,unit_check_um_to_nm,matched_1000x_nm,134
+2026-11-20T12:09:35.687608+00:00,unit_check_um_to_nm,mismatches,0
+2026-11-20T12:09:35.687608+00:00,validity_comparison,flagged_std_value_mean,843934.8837
+2026-11-20T12:09:35.687608+00:00,validity_comparison,unflagged_std_value_mean,3481.576
+2026-11-20T12:09:35.687608+00:00,study_variation,across_doc_std_value_sd,133666.9395
+2026-11-20T12:09:35.687608+00:00,study_variation,within_doc_mean_assay_range,38555.6768

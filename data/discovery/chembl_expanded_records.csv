@@ -1,0 +1,401 @@
+activity_id,document_chembl_id,assay_chembl_id,assay_type,type,relation,value,units,standard_type,standard_relation,standard_value,standard_units,data_validity_comment,data_validity_description,um_to_nm_check
+32260,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.041,uM,IC50,=,41.0,nM,,,ok_1000x_to_nM
+32263,CHEMBL1134862,CHEMBL621151,F,IC50,=,0.3,uM,IC50,=,300.0,nM,,,ok_1000x_to_nM
+32265,CHEMBL1134862,CHEMBL615325,F,IC50,=,7.82,uM,IC50,=,7820.0,nM,,,ok_1000x_to_nM
+32267,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.17,uM,IC50,=,170.0,nM,,,ok_1000x_to_nM
+32270,CHEMBL1134862,CHEMBL621151,F,IC50,=,0.04,uM,IC50,=,40.0,nM,,,ok_1000x_to_nM
+32272,CHEMBL1134862,CHEMBL615325,F,IC50,=,0.44,uM,IC50,=,440.0,nM,,,ok_1000x_to_nM
+32680,CHEMBL1145114,CHEMBL677833,B,IC50,=,9.3,uM,IC50,=,9300.0,nM,,,ok_1000x_to_nM
+32770,CHEMBL1124610,CHEMBL674643,B,IC50,=,500.0,uM,IC50,=,500000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+32771,CHEMBL1124610,CHEMBL675639,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+32772,CHEMBL1124610,CHEMBL674643,B,IC50,=,3000.0,uM,IC50,=,3000000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+32773,CHEMBL1124610,CHEMBL675636,B,Ki,=,1000.0,uM,Ki,=,1000000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+32780,CHEMBL1124610,CHEMBL674643,B,IC50,=,96.0,uM,IC50,=,96000.0,nM,,,ok_1000x_to_nM
+32781,CHEMBL1124610,CHEMBL675636,B,Ki,=,24.0,uM,Ki,=,24000.0,nM,,,ok_1000x_to_nM
+33406,CHEMBL1134862,CHEMBL674637,B,IC50,=,5.31,uM,IC50,=,5310.0,nM,,,ok_1000x_to_nM
+34039,CHEMBL1124610,CHEMBL674643,B,IC50,=,264.0,uM,IC50,=,264000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34040,CHEMBL1124610,CHEMBL675636,B,Ki,=,700.0,uM,Ki,=,700000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34041,CHEMBL1124610,CHEMBL674643,B,IC50,=,0.125,uM,IC50,=,125.0,nM,,,ok_1000x_to_nM
+34042,CHEMBL1124610,CHEMBL675637,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+34045,CHEMBL1124610,CHEMBL674643,B,IC50,>,1250.0,uM,IC50,>,1250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34046,CHEMBL1124610,CHEMBL675636,B,Ki,>,400.0,uM,Ki,>,400000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34047,CHEMBL1124610,CHEMBL674643,B,IC50,>,625.0,uM,IC50,>,625000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34048,CHEMBL1124610,CHEMBL675636,B,Ki,>,250.0,uM,Ki,>,250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34049,CHEMBL1124610,CHEMBL674643,B,IC50,=,35.0,uM,IC50,=,35000.0,nM,,,ok_1000x_to_nM
+34050,CHEMBL1124610,CHEMBL675636,B,Ki,=,11.0,uM,Ki,=,11000.0,nM,,,ok_1000x_to_nM
+34051,CHEMBL1124610,CHEMBL674643,B,IC50,=,900.0,uM,IC50,=,900000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+34052,CHEMBL1124610,CHEMBL676063,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+34669,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.00045,uM,IC50,=,0.45,nM,,,ok_1000x_to_nM
+35294,CHEMBL1124610,CHEMBL674643,B,IC50,=,10.0,uM,IC50,=,10000.0,nM,,,ok_1000x_to_nM
+35295,CHEMBL1124610,CHEMBL675636,B,Ki,=,3.5,uM,Ki,=,3500.0,nM,,,ok_1000x_to_nM
+35296,CHEMBL1124610,CHEMBL674643,B,IC50,=,60.0,uM,IC50,=,60000.0,nM,,,ok_1000x_to_nM
+35297,CHEMBL1124610,CHEMBL674643,B,IC50,=,600.0,uM,IC50,=,600000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+35298,CHEMBL1124610,CHEMBL675637,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+35301,CHEMBL1124610,CHEMBL674643,B,IC50,=,850.0,uM,IC50,=,850000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+35302,CHEMBL1124610,CHEMBL675636,B,Ki,=,300.0,uM,Ki,=,300000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+36510,CHEMBL1124610,CHEMBL675636,B,Ki,=,1350.0,uM,Ki,=,1350000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+36518,CHEMBL1124610,CHEMBL674643,B,IC50,=,3.0,uM,IC50,=,3000.0,nM,,,ok_1000x_to_nM
+36519,CHEMBL1124610,CHEMBL675636,B,Ki,=,1.0,uM,Ki,=,1000.0,nM,,,ok_1000x_to_nM
+37510,CHEMBL1145114,CHEMBL677833,B,IC50,=,8.0,uM,IC50,=,8000.0,nM,,,ok_1000x_to_nM
+40025,CHEMBL1124610,CHEMBL674643,B,IC50,=,1300.0,uM,IC50,=,1300000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+40026,CHEMBL1124610,CHEMBL674643,B,IC50,=,1360.0,uM,IC50,=,1360000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+40027,CHEMBL1124610,CHEMBL675640,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+41220,CHEMBL1124610,CHEMBL674643,B,IC50,=,165.0,uM,IC50,=,165000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41221,CHEMBL1124610,CHEMBL675636,B,Ki,=,308.0,uM,Ki,=,308000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41222,CHEMBL1124610,CHEMBL674643,B,IC50,=,250.0,uM,IC50,=,250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41223,CHEMBL1124610,CHEMBL675639,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+41224,CHEMBL1124610,CHEMBL674643,B,IC50,>,1250.0,uM,IC50,>,1250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41225,CHEMBL1124610,CHEMBL675636,B,Ki,>,400.0,uM,Ki,>,400000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41226,CHEMBL1124610,CHEMBL674643,B,IC50,=,125.0,uM,IC50,=,125000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+41227,CHEMBL1124610,CHEMBL675636,B,Ki,=,49.0,uM,Ki,=,49000.0,nM,,,ok_1000x_to_nM
+42300,CHEMBL1145114,CHEMBL677833,B,IC50,=,0.014,uM,IC50,=,14.0,nM,,,ok_1000x_to_nM
+42432,CHEMBL1124610,CHEMBL674643,B,IC50,>,1250.0,uM,IC50,>,1250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+42433,CHEMBL1124610,CHEMBL674645,B,IC50,,,uM,IC50,,,nM,,,missing_value_or_std
+42434,CHEMBL1124610,CHEMBL675638,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+43662,CHEMBL1124610,CHEMBL674643,B,IC50,=,625.0,uM,IC50,=,625000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+43663,CHEMBL1124610,CHEMBL675636,B,Ki,=,360.0,uM,Ki,=,360000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+44685,CHEMBL1145114,CHEMBL677833,B,IC50,=,1.0,uM,IC50,=,1000.0,nM,,,ok_1000x_to_nM
+44690,CHEMBL1145114,CHEMBL677833,B,IC50,=,0.1,uM,IC50,=,100.0,nM,,,ok_1000x_to_nM
+44695,CHEMBL1145114,CHEMBL677833,B,IC50,=,13.35,uM,IC50,=,13350.0,nM,,,ok_1000x_to_nM
+44885,CHEMBL1124610,CHEMBL674643,B,IC50,=,350.0,uM,IC50,=,350000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+44886,CHEMBL1124610,CHEMBL674643,B,IC50,=,14.0,uM,IC50,=,14000.0,nM,,,ok_1000x_to_nM
+44964,CHEMBL1124610,CHEMBL674646,B,IC50,,,uM,IC50,,,nM,,,missing_value_or_std
+44965,CHEMBL1124610,CHEMBL676065,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+45867,CHEMBL1145114,CHEMBL677833,B,IC50,=,0.238,uM,IC50,=,238.0,nM,,,ok_1000x_to_nM
+45872,CHEMBL1145114,CHEMBL677833,B,IC50,=,0.064,uM,IC50,=,64.0,nM,,,ok_1000x_to_nM
+45958,CHEMBL1124610,CHEMBL674643,B,IC50,=,1400.0,uM,IC50,=,1400000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+45961,CHEMBL1124610,CHEMBL674643,B,IC50,=,430.0,uM,IC50,=,430000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+45962,CHEMBL1124610,CHEMBL675636,B,Ki,=,143.0,uM,Ki,=,143000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+46694,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.022,uM,IC50,=,22.0,nM,,,ok_1000x_to_nM
+47278,CHEMBL1124610,CHEMBL674643,B,IC50,=,13.5,uM,IC50,=,13500.0,nM,,,ok_1000x_to_nM
+47279,CHEMBL1124610,CHEMBL675636,B,Ki,=,4.5,uM,Ki,=,4500.0,nM,,,ok_1000x_to_nM
+47286,CHEMBL1124610,CHEMBL674643,B,IC50,>,250.0,uM,IC50,>,250000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+47933,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.0045,uM,IC50,=,4.5,nM,,,ok_1000x_to_nM
+47936,CHEMBL1134862,CHEMBL621151,F,IC50,=,0.1,uM,IC50,=,100.0,nM,,,ok_1000x_to_nM
+47938,CHEMBL1134862,CHEMBL615490,F,IC50,,,uM,IC50,,,nM,,,missing_value_or_std
+48459,CHEMBL1145114,CHEMBL677833,B,IC50,=,0.508,uM,IC50,=,508.0,nM,,,ok_1000x_to_nM
+48552,CHEMBL1124610,CHEMBL674643,B,IC50,=,450.0,uM,IC50,=,450000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+48553,CHEMBL1124610,CHEMBL675636,B,Ki,=,150.0,uM,Ki,=,150000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+49320,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.2,uM,IC50,=,200.0,nM,,,ok_1000x_to_nM
+49323,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.21,uM,IC50,=,210.0,nM,,,ok_1000x_to_nM
+49326,CHEMBL1134862,CHEMBL674637,B,IC50,=,1.41,uM,IC50,=,1410.0,nM,,,ok_1000x_to_nM
+49329,CHEMBL1134862,CHEMBL621151,F,IC50,=,5.0,uM,IC50,=,5000.0,nM,,,ok_1000x_to_nM
+49331,CHEMBL1134862,CHEMBL615325,F,IC50,=,4.32,uM,IC50,=,4320.0,nM,,,ok_1000x_to_nM
+49415,CHEMBL1132739,CHEMBL679675,B,IC50,,,uM,IC50,,,nM,,,missing_value_or_std
+49986,CHEMBL1124610,CHEMBL674643,B,IC50,=,833.0,uM,IC50,=,833000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+49987,CHEMBL1124610,CHEMBL675636,B,Ki,=,2500.0,uM,Ki,=,2500000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+49988,CHEMBL1124610,CHEMBL674643,B,IC50,=,47.0,uM,IC50,=,47000.0,nM,,,ok_1000x_to_nM
+49989,CHEMBL1124610,CHEMBL675636,B,Ki,=,140.0,uM,Ki,=,140000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+49992,CHEMBL1124610,CHEMBL674643,B,IC50,=,1200.0,uM,IC50,=,1200000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+49993,CHEMBL1124610,CHEMBL675636,B,Ki,=,400.0,uM,Ki,=,400000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+50668,CHEMBL1134862,CHEMBL674637,B,IC50,=,0.0065,uM,IC50,=,6.5,nM,,,ok_1000x_to_nM
+50671,CHEMBL1134862,CHEMBL621151,F,IC50,=,0.04,uM,IC50,=,40.0,nM,,,ok_1000x_to_nM
+50673,CHEMBL1134862,CHEMBL615325,F,IC50,=,2.05,uM,IC50,=,2050.0,nM,,,ok_1000x_to_nM
+51141,CHEMBL1145114,CHEMBL677833,B,IC50,=,8.4,uM,IC50,=,8400.0,nM,,,ok_1000x_to_nM
+51244,CHEMBL1124610,CHEMBL674643,B,IC50,=,1100.0,uM,IC50,=,1100000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+51245,CHEMBL1124610,CHEMBL675636,B,Ki,=,341.0,uM,Ki,=,341000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+51249,CHEMBL1124610,CHEMBL674643,B,IC50,=,560.0,uM,IC50,=,560000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+51250,CHEMBL1124610,CHEMBL675636,B,Ki,=,160.0,uM,Ki,=,160000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+51818,CHEMBL1134862,CHEMBL674637,B,IC50,>,20.0,uM,IC50,>,20000.0,nM,,,ok_1000x_to_nM
+52474,CHEMBL1124610,CHEMBL674643,B,IC50,=,6500.0,uM,IC50,=,6500000.0,nM,Outside typical range,"Values for this activity type are unusually large/small, so may not be accurate",ok_1000x_to_nM
+52475,CHEMBL1124610,CHEMBL675641,B,Ki,,,uM,Ki,,,nM,,,missing_value_or_std
+16404749,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,13.2,,Ratio IC50,>,13.2,,,,not_applicable
+16404750,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,1.7,,Ratio IC50,>,1.7,,,,not_applicable
+16404751,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,11.9,,Ratio IC50,>,11.9,,,,not_applicable
+16404752,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,=,5.2,,Ratio IC50,=,5.2,,,,not_applicable
+16404753,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,3.5,,Ratio IC50,>,3.5,,,,not_applicable
+16404754,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,25.3,,Ratio IC50,>,25.3,,,,not_applicable
+16404755,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,=,15.7,,Ratio IC50,=,15.7,,,,not_applicable
+16404756,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,7.9,,Ratio IC50,>,7.9,,,,not_applicable
+16404757,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,22.7,,Ratio IC50,>,22.7,,,,not_applicable
+16404758,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,=,6.5,,Ratio IC50,=,6.5,,,,not_applicable
+16404759,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,27.8,,Ratio IC50,>,27.8,,,,not_applicable
+16404760,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,8.4,,Ratio IC50,>,8.4,,,,not_applicable
+16404761,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,>,4.6,,Ratio IC50,>,4.6,,,,not_applicable
+16404762,CHEMBL3739350,CHEMBL3743368,B,Ratio IC50,=,2.5,,Ratio IC50,=,2.5,,,,not_applicable
+16404763,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404764,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404765,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404766,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404767,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404768,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404769,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404770,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404771,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404772,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404773,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404774,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404775,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16404776,CHEMBL3739350,CHEMBL3743369,B,Ratio IC50,=,5.0,,Ratio IC50,=,5.0,,,,not_applicable
+16410641,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.001,uM,IC50,=,1.0,nM,,,ok_1000x_to_nM
+16410642,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.88,uM,IC50,=,880.0,nM,,,ok_1000x_to_nM
+16410643,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.033,uM,IC50,=,33.0,nM,,,ok_1000x_to_nM
+16410644,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.39,uM,IC50,=,390.0,nM,,,ok_1000x_to_nM
+16410645,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.027,uM,IC50,=,27.0,nM,,,ok_1000x_to_nM
+16410646,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410647,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.034,uM,IC50,=,34.0,nM,,,ok_1000x_to_nM
+16410648,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.032,uM,IC50,=,32.0,nM,,,ok_1000x_to_nM
+16410649,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.027,uM,IC50,=,27.0,nM,,,ok_1000x_to_nM
+16410650,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.072,uM,IC50,=,72.0,nM,,,ok_1000x_to_nM
+16410651,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.031,uM,IC50,=,31.0,nM,,,ok_1000x_to_nM
+16410652,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.009,uM,IC50,=,9.0,nM,,,ok_1000x_to_nM
+16410653,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.005,uM,IC50,=,5.0,nM,,,ok_1000x_to_nM
+16410654,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410655,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410656,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410657,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410658,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410659,CHEMBL3739340,CHEMBL3745491,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16410660,CHEMBL3739340,CHEMBL3745491,B,IC50,=,0.0005,uM,IC50,=,0.5,nM,,,ok_1000x_to_nM
+16410709,CHEMBL3739340,CHEMBL3745496,B,INH,,,,Inhibition,,,%,,,not_applicable
+16413440,CHEMBL3739276,CHEMBL3743704,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16416924,CHEMBL3745647,CHEMBL3750872,B,IC50,=,0.6,uM,IC50,=,600.0,nM,,,ok_1000x_to_nM
+16416925,CHEMBL3745647,CHEMBL3750872,B,IC50,=,0.2,uM,IC50,=,200.0,nM,Potential transcription error,"Values appear to be an order of magnitude different from previously reported, so units may be incorrect",ok_1000x_to_nM
+16416926,CHEMBL3745647,CHEMBL3750872,B,IC50,=,0.26,uM,IC50,=,260.0,nM,,,ok_1000x_to_nM
+16416927,CHEMBL3745647,CHEMBL3750872,B,IC50,=,0.28,uM,IC50,=,280.0,nM,,,ok_1000x_to_nM
+16416928,CHEMBL3745647,CHEMBL3750872,B,IC50,=,1.45,uM,IC50,=,1450.0,nM,,,ok_1000x_to_nM
+16416929,CHEMBL3745647,CHEMBL3750872,B,IC50,=,6.67,uM,IC50,=,6670.0,nM,,,ok_1000x_to_nM
+16416930,CHEMBL3745647,CHEMBL3750872,B,IC50,=,1.26,uM,IC50,=,1260.0,nM,,,ok_1000x_to_nM
+16416931,CHEMBL3745647,CHEMBL3750872,B,IC50,=,4.13,uM,IC50,=,4130.0,nM,,,ok_1000x_to_nM
+16416932,CHEMBL3745647,CHEMBL3750872,B,IC50,=,9.58,uM,IC50,=,9580.0,nM,,,ok_1000x_to_nM
+16416933,CHEMBL3745647,CHEMBL3750872,B,IC50,=,5.02,uM,IC50,=,5020.0,nM,,,ok_1000x_to_nM
+16416934,CHEMBL3745647,CHEMBL3750872,B,IC50,=,21.31,uM,IC50,=,21310.0,nM,,,ok_1000x_to_nM
+16416935,CHEMBL3745647,CHEMBL3750872,B,IC50,=,8.54,uM,IC50,=,8540.0,nM,,,ok_1000x_to_nM
+16416936,CHEMBL3745647,CHEMBL3750872,B,IC50,=,7.37,uM,IC50,=,7370.0,nM,,,ok_1000x_to_nM
+16416937,CHEMBL3745647,CHEMBL3750872,B,IC50,=,9.26,uM,IC50,=,9260.0,nM,,,ok_1000x_to_nM
+16416938,CHEMBL3745647,CHEMBL3750872,B,IC50,=,6.58,uM,IC50,=,6580.0,nM,,,ok_1000x_to_nM
+16416939,CHEMBL3745647,CHEMBL3750872,B,IC50,=,5.96,uM,IC50,=,5960.0,nM,,,ok_1000x_to_nM
+16416940,CHEMBL3745647,CHEMBL3750872,B,IC50,=,10.69,uM,IC50,=,10690.0,nM,,,ok_1000x_to_nM
+16416941,CHEMBL3745647,CHEMBL3750872,B,IC50,=,25.58,uM,IC50,=,25580.0,nM,,,ok_1000x_to_nM
+16416942,CHEMBL3745647,CHEMBL3750872,B,IC50,=,10.92,uM,IC50,=,10920.0,nM,,,ok_1000x_to_nM
+16416943,CHEMBL3745647,CHEMBL3750872,B,IC50,=,12.24,uM,IC50,=,12240.0,nM,,,ok_1000x_to_nM
+16416944,CHEMBL3745647,CHEMBL3750872,B,IC50,=,26.92,uM,IC50,=,26920.0,nM,,,ok_1000x_to_nM
+16416945,CHEMBL3745647,CHEMBL3750872,B,IC50,=,15.16,uM,IC50,=,15160.0,nM,,,ok_1000x_to_nM
+16416946,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.018,,IC50,=,9594.01,nM,,,not_applicable
+16416947,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.912,,IC50,=,12246.16,nM,,,not_applicable
+16416948,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.384,,IC50,=,4130.48,nM,,,not_applicable
+16416949,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.224,,IC50,=,5970.35,nM,,,not_applicable
+16416950,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,6.521,,IC50,=,301.3,nM,,,not_applicable
+16416951,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.175,,IC50,=,6683.44,nM,,,not_applicable
+16416952,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.068,,IC50,=,8550.67,nM,,,not_applicable
+16416953,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.671,,IC50,=,21330.45,nM,,,not_applicable
+16416954,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,6.221,,IC50,=,601.17,nM,,,not_applicable
+16416955,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.838,,IC50,=,1452.11,nM,,,not_applicable
+16416956,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.819,,IC50,=,15170.5,nM,,,not_applicable
+16416957,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.569,,IC50,=,26977.39,nM,,,not_applicable
+16416958,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.132,,IC50,=,7379.04,nM,,,not_applicable
+16416959,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.033,,IC50,=,9268.3,nM,,,not_applicable
+16416960,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.299,,IC50,=,5023.43,nM,,,not_applicable
+16416961,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.181,,IC50,=,6591.74,nM,,,not_applicable
+16416962,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,5.899,,IC50,=,1261.83,nM,,,not_applicable
+16416963,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.971,,IC50,=,10690.55,nM,,,not_applicable
+16416964,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.961,,IC50,=,10939.56,nM,,,not_applicable
+16416965,CHEMBL3745647,CHEMBL3750872,B,pIC50,=,4.592,,IC50,=,25585.86,nM,,,not_applicable
+16421916,CHEMBL3745712,CHEMBL3750398,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16425419,CHEMBL3745631,CHEMBL3749840,B,INH,=,6.1,%,Inhibition,=,6.1,%,,,not_applicable
+16425950,CHEMBL3745617,CHEMBL3748754,B,GI50,=,1.8,uM,GI50,=,1800.0,nM,,,ok_1000x_to_nM
+16426113,CHEMBL3745631,CHEMBL3751284,B,INH,=,-5.5,%,Inhibition,=,-5.5,%,,,not_applicable
+16431810,CHEMBL3745707,CHEMBL3749433,B,IC50,>,10.0,uM,IC50,>,10000.0,nM,,,ok_1000x_to_nM
+16433833,CHEMBL3751797,CHEMBL3756753,B,INH,=,9.3,%,Inhibition,=,9.3,%,,,not_applicable
+16433834,CHEMBL3751797,CHEMBL3756753,B,INH,=,51.7,%,Inhibition,=,51.7,%,,,not_applicable
+16435150,CHEMBL3751776,CHEMBL3756968,B,IC50,=,290.46,nM,IC50,=,290.46,nM,,,not_applicable
+26768727,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768728,CHEMBL5725453,CHEMBL5730835,B,IC50,=,40.1,nM,IC50,=,40.1,nM,,,not_applicable
+26768729,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768730,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768734,CHEMBL5725453,CHEMBL5730837,B,IC50,=,14.5,nM,IC50,=,14.5,nM,,,not_applicable
+26768735,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768736,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768737,CHEMBL5725453,CHEMBL5730835,B,IC50,=,22.6,nM,IC50,=,22.6,nM,,,not_applicable
+26768738,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768739,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768743,CHEMBL5725453,CHEMBL5730837,B,IC50,=,87.3,nM,IC50,=,87.3,nM,,,not_applicable
+26768744,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768745,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768746,CHEMBL5725453,CHEMBL5730835,B,IC50,=,31.9,nM,IC50,=,31.9,nM,,,not_applicable
+26768747,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768748,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768752,CHEMBL5725453,CHEMBL5730837,B,IC50,=,133.0,nM,IC50,=,133.0,nM,,,not_applicable
+26768753,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768754,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768755,CHEMBL5725453,CHEMBL5730835,B,IC50,=,2.1,nM,IC50,=,2.1,nM,,,not_applicable
+26768756,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768757,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768761,CHEMBL5725453,CHEMBL5730837,B,IC50,=,6.4,nM,IC50,=,6.4,nM,,,not_applicable
+26768762,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768763,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768764,CHEMBL5725453,CHEMBL5730835,B,IC50,=,1.2,nM,IC50,=,1.2,nM,,,not_applicable
+26768765,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768766,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768770,CHEMBL5725453,CHEMBL5730837,B,IC50,=,4.0,nM,IC50,=,4.0,nM,,,not_applicable
+26768771,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768772,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768773,CHEMBL5725453,CHEMBL5730835,B,IC50,=,1.5,nM,IC50,=,1.5,nM,,,not_applicable
+26768774,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768775,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768779,CHEMBL5725453,CHEMBL5730837,B,IC50,=,5.0,nM,IC50,=,5.0,nM,,,not_applicable
+26768780,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768781,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768782,CHEMBL5725453,CHEMBL5730835,B,IC50,=,3.3,nM,IC50,=,3.3,nM,,,not_applicable
+26768783,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768784,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768788,CHEMBL5725453,CHEMBL5730837,B,IC50,=,7.0,nM,IC50,=,7.0,nM,,,not_applicable
+26768789,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768790,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768791,CHEMBL5725453,CHEMBL5730835,B,IC50,=,0.9,nM,IC50,=,0.9,nM,,,not_applicable
+26768792,CHEMBL5725453,CHEMBL5730835,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768793,CHEMBL5725453,CHEMBL5730835,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26768797,CHEMBL5725453,CHEMBL5730837,B,IC50,=,20.0,nM,IC50,=,20.0,nM,,,not_applicable
+26768798,CHEMBL5725453,CHEMBL5730837,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26768799,CHEMBL5725453,CHEMBL5730837,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810962,CHEMBL5725531,CHEMBL5730992,B,IC50,=,2.3,nM,IC50,=,2.3,nM,,,not_applicable
+26810963,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810964,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810968,CHEMBL5725531,CHEMBL5730992,B,IC50,=,1.6,nM,IC50,=,1.6,nM,,,not_applicable
+26810969,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810970,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810974,CHEMBL5725531,CHEMBL5730992,B,IC50,=,21.5,nM,IC50,=,21.5,nM,,,not_applicable
+26810975,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810976,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810980,CHEMBL5725531,CHEMBL5730992,B,IC50,=,2.0,nM,IC50,=,2.0,nM,,,not_applicable
+26810981,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810982,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810986,CHEMBL5725531,CHEMBL5730992,B,IC50,=,7.8,nM,IC50,=,7.8,nM,,,not_applicable
+26810987,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810988,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810992,CHEMBL5725531,CHEMBL5730992,B,IC50,=,1.4,nM,IC50,=,1.4,nM,,,not_applicable
+26810993,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26810994,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26810998,CHEMBL5725531,CHEMBL5730992,B,IC50,=,5.8,nM,IC50,=,5.8,nM,,,not_applicable
+26810999,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811000,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811004,CHEMBL5725531,CHEMBL5730992,B,IC50,=,9.5,nM,IC50,=,9.5,nM,,,not_applicable
+26811005,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811006,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811010,CHEMBL5725531,CHEMBL5730992,B,IC50,=,6.6,nM,IC50,=,6.6,nM,,,not_applicable
+26811011,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811012,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811016,CHEMBL5725531,CHEMBL5730992,B,IC50,=,21.7,nM,IC50,=,21.7,nM,,,not_applicable
+26811017,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811018,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811022,CHEMBL5725531,CHEMBL5730992,B,IC50,=,3.9,nM,IC50,=,3.9,nM,,,not_applicable
+26811023,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811024,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811028,CHEMBL5725531,CHEMBL5730992,B,IC50,=,2.9,nM,IC50,=,2.9,nM,,,not_applicable
+26811029,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811030,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811034,CHEMBL5725531,CHEMBL5730992,B,IC50,=,2.7,nM,IC50,=,2.7,nM,,,not_applicable
+26811035,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811036,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811040,CHEMBL5725531,CHEMBL5730992,B,IC50,=,2.9,nM,IC50,=,2.9,nM,,,not_applicable
+26811041,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811042,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811046,CHEMBL5725531,CHEMBL5730992,B,IC50,=,25.0,nM,IC50,=,25.0,nM,,,not_applicable
+26811047,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811048,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811052,CHEMBL5725531,CHEMBL5730992,B,IC50,=,17.5,nM,IC50,=,17.5,nM,,,not_applicable
+26811053,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811054,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+26811058,CHEMBL5725531,CHEMBL5730992,B,IC50,=,4.8,nM,IC50,=,4.8,nM,,,not_applicable
+26811059,CHEMBL5725531,CHEMBL5730992,B,kon,=,,M-1-s-1,kon,=,,,,,not_applicable
+26811060,CHEMBL5725531,CHEMBL5730992,B,koff,=,,s-1,k_off,=,,s-1,,,not_applicable
+29296677,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.523,nM,IC50,=,0.523,nM,,,not_applicable
+29296678,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.617,nM,IC50,=,0.617,nM,,,not_applicable
+29296679,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.564,nM,IC50,=,0.564,nM,,,not_applicable
+29296680,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.525,nM,IC50,=,0.525,nM,,,not_applicable
+29296681,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.946,nM,IC50,=,0.946,nM,,,not_applicable
+29296682,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.144,nM,IC50,=,0.144,nM,,,not_applicable
+29296683,CHEMBL6177958,CHEMBL6179679,B,IC50,=,2.913,nM,IC50,=,2.913,nM,,,not_applicable
+29296684,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.675,nM,IC50,=,0.675,nM,,,not_applicable
+29296685,CHEMBL6177958,CHEMBL6179679,B,IC50,=,1.67,nM,IC50,=,1.67,nM,,,not_applicable
+29296686,CHEMBL6177958,CHEMBL6179679,B,IC50,=,1.159,nM,IC50,=,1.159,nM,,,not_applicable
+29296687,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.313,nM,IC50,=,0.313,nM,,,not_applicable
+29296688,CHEMBL6177958,CHEMBL6179679,B,IC50,=,2.156,nM,IC50,=,2.156,nM,,,not_applicable
+29296689,CHEMBL6177958,CHEMBL6179679,B,IC50,=,0.102,nM,IC50,=,0.102,nM,,,not_applicable
+29296690,CHEMBL6177958,CHEMBL6179680,B,IC50,=,0.263,nM,IC50,=,0.263,nM,,,not_applicable
+29296691,CHEMBL6177958,CHEMBL6179680,B,IC50,=,0.18,nM,IC50,=,0.18,nM,,,not_applicable
+29296692,CHEMBL6177958,CHEMBL6179680,B,IC50,=,0.061,nM,IC50,=,0.061,nM,,,not_applicable
+29307973,CHEMBL6182828,CHEMBL6183001,B,IC50,=,0.32,uM,IC50,=,320.0,nM,,,ok_1000x_to_nM
+29307974,CHEMBL6182828,CHEMBL6183001,B,IC50,=,46.6,nM,IC50,=,46.6,nM,,,not_applicable
+29308921,CHEMBL6182834,CHEMBL6183203,B,Activity,=,3.45,ng/ml,Activity,=,3.45,ng/ml,,,not_applicable
+29308923,CHEMBL6182834,CHEMBL6183205,B,FC,=,2.58,,FC,=,2.58,,,,not_applicable
+29310072,CHEMBL6182847,CHEMBL6183450,B,INH,=,80.05,%,Inhibition,=,80.05,%,,,not_applicable
+29310073,CHEMBL6182847,CHEMBL6183450,B,INH,=,47.3,%,Inhibition,=,47.3,%,,,not_applicable
+29310074,CHEMBL6182847,CHEMBL6183450,B,INH,=,46.08,%,Inhibition,=,46.08,%,,,not_applicable
+29310075,CHEMBL6182847,CHEMBL6183450,B,INH,=,61.12,%,Inhibition,=,61.12,%,,,not_applicable
+29310076,CHEMBL6182847,CHEMBL6183450,B,INH,=,75.66,%,Inhibition,=,75.66,%,,,not_applicable
+29310077,CHEMBL6182847,CHEMBL6183450,B,INH,=,48.5,%,Inhibition,=,48.5,%,,,not_applicable
+29310078,CHEMBL6182847,CHEMBL6183450,B,INH,=,48.83,%,Inhibition,=,48.83,%,,,not_applicable
+29310079,CHEMBL6182847,CHEMBL6183450,B,INH,=,54.32,%,Inhibition,=,54.32,%,,,not_applicable
+29310080,CHEMBL6182847,CHEMBL6183450,B,INH,=,84.6,%,Inhibition,=,84.6,%,,,not_applicable
+29310081,CHEMBL6182847,CHEMBL6183450,B,INH,=,83.79,%,Inhibition,=,83.79,%,,,not_applicable
+29310082,CHEMBL6182847,CHEMBL6183450,B,INH,=,81.91,%,Inhibition,=,81.91,%,,,not_applicable
+29310083,CHEMBL6182847,CHEMBL6183450,B,INH,=,87.15,%,Inhibition,=,87.15,%,,,not_applicable
+29310084,CHEMBL6182847,CHEMBL6183450,B,INH,=,82.63,%,Inhibition,=,82.63,%,,,not_applicable
+29310085,CHEMBL6182847,CHEMBL6183450,B,INH,=,85.41,%,Inhibition,=,85.41,%,,,not_applicable
+29310086,CHEMBL6182847,CHEMBL6183450,B,INH,=,80.39,%,Inhibition,=,80.39,%,,,not_applicable
+29310087,CHEMBL6182847,CHEMBL6183450,B,INH,=,89.81,%,Inhibition,=,89.81,%,,,not_applicable
+29310088,CHEMBL6182847,CHEMBL6183450,B,INH,=,88.06,%,Inhibition,=,88.06,%,,,not_applicable
+29310089,CHEMBL6182847,CHEMBL6183450,B,INH,=,89.04,%,Inhibition,=,89.04,%,,,not_applicable
+29310090,CHEMBL6182847,CHEMBL6183450,B,INH,=,89.14,%,Inhibition,=,89.14,%,,,not_applicable
+29310091,CHEMBL6182847,CHEMBL6183450,B,INH,=,90.18,%,Inhibition,=,90.18,%,,,not_applicable
+29310092,CHEMBL6182847,CHEMBL6183450,B,INH,=,93.15,%,Inhibition,=,93.15,%,,,not_applicable
+29310093,CHEMBL6182847,CHEMBL6183450,B,INH,=,90.24,%,Inhibition,=,90.24,%,,,not_applicable
+29310094,CHEMBL6182847,CHEMBL6183450,B,INH,=,79.9,%,Inhibition,=,79.9,%,,,not_applicable
+29310095,CHEMBL6182847,CHEMBL6183450,B,INH,=,71.4,%,Inhibition,=,71.4,%,,,not_applicable
+29310096,CHEMBL6182847,CHEMBL6183450,B,INH,=,81.81,%,Inhibition,=,81.81,%,,,not_applicable
+29310103,CHEMBL6182847,CHEMBL6183452,B,IC50,=,78.22,nM,IC50,=,78.22,nM,,,not_applicable
+29310104,CHEMBL6182847,CHEMBL6183452,B,IC50,=,53.37,nM,IC50,=,53.37,nM,,,not_applicable
+29310105,CHEMBL6182847,CHEMBL6183452,B,IC50,=,37.62,nM,IC50,=,37.62,nM,,,not_applicable
+29310106,CHEMBL6182847,CHEMBL6183452,B,IC50,=,18.81,nM,IC50,=,18.81,nM,,,not_applicable
+29310107,CHEMBL6182847,CHEMBL6183452,B,IC50,=,93.85,nM,IC50,=,93.85,nM,,,not_applicable
+29310108,CHEMBL6182847,CHEMBL6183452,B,IC50,=,52.93,nM,IC50,=,52.93,nM,,,not_applicable
+29310109,CHEMBL6182847,CHEMBL6183453,B,IC50,=,484.96,nM,IC50,=,484.96,nM,,,not_applicable
+29310110,CHEMBL6182847,CHEMBL6183453,B,IC50,=,381.59,nM,IC50,=,381.59,nM,,,not_applicable
+29310111,CHEMBL6182847,CHEMBL6183453,B,IC50,=,338.2,nM,IC50,=,338.2,nM,,,not_applicable
+29310112,CHEMBL6182847,CHEMBL6183453,B,IC50,=,158.57,nM,IC50,=,158.57,nM,,,not_applicable
+29310113,CHEMBL6182847,CHEMBL6183453,B,IC50,>,5000.0,nM,IC50,>,5000.0,nM,,,not_applicable
+29310114,CHEMBL6182847,CHEMBL6183453,B,IC50,=,307.11,nM,IC50,=,307.11,nM,,,not_applicable
+29310731,CHEMBL6182852,CHEMBL6183647,B,INH,=,61.0,%,Inhibition,=,61.0,%,,,not_applicable
+29313754,CHEMBL6182879,CHEMBL6184534,B,IC50,=,291.7,nM,IC50,=,291.7,nM,,,not_applicable
+29313755,CHEMBL6182879,CHEMBL6184534,B,IC50,=,48.4,nM,IC50,=,48.4,nM,,,not_applicable
+29313756,CHEMBL6182879,CHEMBL6184534,B,IC50,=,91.7,nM,IC50,=,91.7,nM,,,not_applicable
+29313757,CHEMBL6182879,CHEMBL6184534,B,IC50,=,75.8,nM,IC50,=,75.8,nM,,,not_applicable
+29313758,CHEMBL6182879,CHEMBL6184534,B,IC50,=,117.7,nM,IC50,=,117.7,nM,,,not_applicable
+29313759,CHEMBL6182879,CHEMBL6184534,B,IC50,>,1000.0,nM,IC50,>,1000.0,nM,,,not_applicable
+29313760,CHEMBL6182879,CHEMBL6184534,B,IC50,=,894.7,nM,IC50,=,894.7,nM,,,not_applicable
+29313761,CHEMBL6182879,CHEMBL6184534,B,IC50,=,45.5,nM,IC50,=,45.5,nM,,,not_applicable
+29313762,CHEMBL6182879,CHEMBL6184534,B,IC50,>,1000.0,nM,IC50,>,1000.0,nM,,,not_applicable
+29313763,CHEMBL6182879,CHEMBL6184534,B,IC50,=,9.8,nM,IC50,=,9.8,nM,,,not_applicable
+29313764,CHEMBL6182879,CHEMBL6184534,B,IC50,=,130.1,nM,IC50,=,130.1,nM,,,not_applicable
+29313765,CHEMBL6182879,CHEMBL6184534,B,IC50,=,4.81,nM,IC50,=,4.81,nM,,,not_applicable
+29313766,CHEMBL6182879,CHEMBL6184534,B,IC50,,,,IC50,,,,,,not_applicable
+29313767,CHEMBL6182879,CHEMBL6184534,B,IC50,=,13.08,nM,IC50,=,13.08,nM,,,not_applicable
+29313801,CHEMBL6182879,CHEMBL6184542,B,Ratio IC50,=,1.3,,Ratio IC50,=,1.3,,,,not_applicable
+29313802,CHEMBL6182879,CHEMBL6184542,B,Ratio IC50,=,2.7,,Ratio IC50,=,2.7,,,,not_applicable
+29313803,CHEMBL6182879,CHEMBL6184543,B,IC50,=,0.025,nM,IC50,=,0.025,nM,,,not_applicable
+29327142,CHEMBL6193874,CHEMBL4879673,B,Inhibition,=,11.0,%,Inhibition,=,11.0,%,,,not_applicable
+29327143,CHEMBL6193874,CHEMBL4879674,B,Inhibition,=,4.0,%,Inhibition,=,4.0,%,,,not_applicable
+29327144,CHEMBL6193874,CHEMBL4879675,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29327145,CHEMBL6193874,CHEMBL4879676,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29327146,CHEMBL6193874,CHEMBL4879677,B,Inhibition,=,29.0,%,Inhibition,=,29.0,%,,,not_applicable
+29327147,CHEMBL6193874,CHEMBL4879678,B,Inhibition,=,6.0,%,Inhibition,=,6.0,%,,,not_applicable
+29327148,CHEMBL6193874,CHEMBL4879679,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29327149,CHEMBL6193874,CHEMBL4879680,B,Inhibition,=,16.0,%,Inhibition,=,16.0,%,,,not_applicable
+29327150,CHEMBL6193874,CHEMBL4879681,B,Inhibition,=,20.0,%,Inhibition,=,20.0,%,,,not_applicable
+29327151,CHEMBL6193874,CHEMBL4879682,B,Inhibition,=,3.0,%,Inhibition,=,3.0,%,,,not_applicable
+29327152,CHEMBL6193874,CHEMBL4879683,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29327153,CHEMBL6193874,CHEMBL4879684,B,Inhibition,=,9.0,%,Inhibition,=,9.0,%,,,not_applicable
+29328051,CHEMBL6193878,CHEMBL6194745,B,Effect,=,95.0,%,Effect,=,95.0,%,,,not_applicable
+29329978,CHEMBL6193874,CHEMBL4879673,B,Inhibition,=,11.0,%,Inhibition,=,11.0,%,,,not_applicable
+29329979,CHEMBL6193874,CHEMBL4879674,B,Inhibition,=,4.0,%,Inhibition,=,4.0,%,,,not_applicable
+29329980,CHEMBL6193874,CHEMBL4879675,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29329981,CHEMBL6193874,CHEMBL4879676,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29329982,CHEMBL6193874,CHEMBL4879677,B,Inhibition,=,29.0,%,Inhibition,=,29.0,%,,,not_applicable
+29329983,CHEMBL6193874,CHEMBL4879678,B,Inhibition,=,6.0,%,Inhibition,=,6.0,%,,,not_applicable
+29329984,CHEMBL6193874,CHEMBL4879679,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29329985,CHEMBL6193874,CHEMBL4879680,B,Inhibition,=,16.0,%,Inhibition,=,16.0,%,,,not_applicable
+29329986,CHEMBL6193874,CHEMBL4879681,B,Inhibition,=,20.0,%,Inhibition,=,20.0,%,,,not_applicable
+29329987,CHEMBL6193874,CHEMBL4879682,B,Inhibition,=,3.0,%,Inhibition,=,3.0,%,,,not_applicable
+29329988,CHEMBL6193874,CHEMBL4879683,B,Inhibition,=,0.0,%,Inhibition,=,0.0,%,,,not_applicable
+29329989,CHEMBL6193874,CHEMBL4879684,B,Inhibition,=,9.0,%,Inhibition,=,9.0,%,,,not_applicable
